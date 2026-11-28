@@ -128,7 +128,7 @@ export const myProjects = [
       },
     ],
   },
- {
+  {
     id: 7,
     title: "Differential Gearbox Assembly",
     description:
@@ -172,6 +172,67 @@ export const myProjects = [
   },
   {
     id: 9,
+    title: "Knuckle Joint Assembly",
+    description:
+      "A 3D CAD assembly of a mechanical knuckle joint designed in SOLIDWORKS to connect two rods subjected to axial tensile loads while permitting angular misalignment in a single plane.",
+    subDescription: [
+      "Assembly Scale: 5 unique resolved solid parts (fork end, eye end, knuckle pin, collar, and taper pin).",
+      "Mates & Constraints: 9 evaluated top-level mates ensuring accurate concentricity and axial alignment.",
+      "Applications: Tie rod joints, suspension linkages, valve rods, and mechanical CAD/CAM reference.",
+    ],
+    href: "https://sketchfab.com/models/5e5cedc04e5e45b3b2ebeb0479a691b8/embed",
+    logo: "/assets/logos/soildworks.png",
+    image: "/assets/projects/knuckle-joint.png",
+    tags: [
+      {
+        id: 1,
+        name: "SolidWorks",
+        path: "/assets/logos/soildworks.png",
+      },
+    ],
+  },
+{
+    id: 10,
+    title: "Infinity Cube — Parametric 3D Loop",
+    description:
+      "Continuous geometric infinity loop sculpture modeled in SOLIDWORKS using 3D swept path geometry and twisted multi-strand profiles.",
+    subDescription: [
+      "3D curve-driven sweep with G2 curvature-continuous corner transitions.",
+      "Exported with metallic PBR shading for interactive WebGL inspection.",
+    ],
+    href: "https://sketchfab.com/models/92be3b7e407842c8a7bf45e0e8e5d2d0/embed",
+    logo: "/assets/logos/soildworks.png",
+    image: "/assets/projects/infinity-cube.png",
+    tags: [
+      {
+        id: 1,
+        name: "SolidWorks",
+        path: "/assets/logos/soildworks.png",
+      },
+    ],
+  },
+  {
+    id: 11,
+    title: "Coca-Cola Crown Bottle Cap",
+    description:
+      "21-tooth crown bottle cap modeled in SOLIDWORKS with radial crimped skirt geometry and UV-mapped glossy painted tin branding.",
+    subDescription: [
+      "Circular-patterned 21-flute crimp profile with filleted top rim.",
+      "Custom planar UV projection and PBR material mapping for WebGL.",
+    ],
+    href: "https://sketchfab.com/models/ff25315dd70b46539201abddb5b9a4d5/embed",
+    logo: "/assets/logos/soildworks.png",
+    image: "/assets/projects/coca-cola-cap.png",
+    tags: [
+      {
+        id: 1,
+        name: "SolidWorks",
+        path: "/assets/logos/soildworks.png",
+      },
+    ],
+  },
+  {
+    id: 12,
     title: "4-Cylinder Engine Assembly",
     description:
       "3D parametric modeling, component mating, and dynamic motion analysis of an internal combustion engine.",
@@ -193,7 +254,7 @@ export const myProjects = [
     ],
   },
   {
-    id: 10,
+    id: 13,
     title: "Car Suspension & Steering System",
     description:
       "Complete 3D structural model and geometric constraint design for an automotive suspension assembly.",
@@ -214,7 +275,7 @@ export const myProjects = [
     ],
   },
   {
-    id: 11,
+    id: 14,
     title: "Automotive Car Wheel Assembly",
     description:
       "Precision parametric rim and tire CAD design optimized for structural integrity and aerodynamics.",
@@ -235,7 +296,7 @@ export const myProjects = [
     ],
   },
   {
-    id: 12,
+    id: 15,
     title: "Converging Pipe CFD Simulation",
     description:
       "Computational Fluid Dynamics (CFD) simulation examining velocity contours and pressure distribution.",
@@ -256,7 +317,7 @@ export const myProjects = [
     ],
   },
   {
-    id: 13,
+    id: 16,
     title: "Laminar Pipe Flow Analysis",
     description:
       "Conducted a computational analysis of laminar flow through a constant-diameter pipe in ANSYS 2026 R1 (Student). The simulation effectively captures the development of a parabolic velocity profile, characterized by maximum velocity at the centerline and near-zero velocity at the walls due to the no-slip condition.",
@@ -277,7 +338,7 @@ export const myProjects = [
     ],
   },
   {
-    id: 14,
+    id: 17,
     title: "Cantilever Beam FEA",
     description:
       "Performed a Static Structural analysis of a cantilever beam in ANSYS 2026 R1 (Student). Applied a point load at the free end with a fixed support at the base. Results show a maximum total deformation of 0.1925 mm at the free end, with zero deformation at the fixed support.",
@@ -298,7 +359,7 @@ export const myProjects = [
     ],
   },
   {
-    id: 15,
+    id: 18,
     title: "Turbulent Flow Over a Backward-Facing Step",
     description:
       "Conducted a NASA-validated CFD simulation of turbulent flow over a backward-facing step. Validated wall shear stress and reattachment points against empirical NASA data to ensure computational accuracy.",
@@ -319,7 +380,7 @@ export const myProjects = [
     ],
   },
   {
-    id: 16,
+    id: 19,
     title: "Laminar Boundary Layer Over a Flat Plate",
     description:
       "Simulated the development of a laminar boundary layer over a flat plate. Successfully captured velocity contours and analyzed the boundary layer thickness growth along the length of the plate.",
@@ -340,7 +401,7 @@ export const myProjects = [
     ],
   },
   {
-    id: 17,
+    id: 20,
     title: "Shaft Torsion FEA",
     description:
       "Performed a Static Structural torsion analysis on a 500 mm × 40 mm Structural Steel circular shaft in ANSYS 2026 R1 (Student). Applied a 5 × 10⁵ N·mm torsional moment at the free end with a fixed support at the opposite face to evaluate shear stress, von-Mises stress, and angular deformation.",
@@ -361,7 +422,7 @@ export const myProjects = [
     ],
   },
   {
-    id: 18,
+    id: 21,
     title: "Pin Fin Steady-State Thermal Analysis",
     description:
       "Conducted a Steady-State Thermal simulation of a 100 mm × 10 mm Aluminium K205 circular pin fin in ANSYS 2026 R1 (Student). Evaluated conductive-convective heat dissipation with a 100 °C base temperature and 30 °C ambient convection.",
@@ -382,7 +443,7 @@ export const myProjects = [
     ],
   },
   {
-    id: 19,
+    id: 22,
     title: "Rotating Disc Axisymmetric FEA",
     description:
       "Executed a 2D axisymmetric Static Structural analysis of a rotating Structural Steel disc (125 mm × 10 mm) at 628.32 rad/s in ANSYS 2026 R1 (Student) to determine centrifugal hoop/radial stresses and radial expansion.",
@@ -403,7 +464,7 @@ export const myProjects = [
     ],
   },
   {
-    id: 20,
+    id: 23,
     title: "Rotating Shaft Modal Vibration Analysis",
     description:
       "Conducted a free-vibration Modal analysis of a 600 mm Structural Steel shaft carrying a 9 kg central point mass in ANSYS 2026 R1 (Student), extracting the first 8 natural frequencies and bending/torsional mode shapes.",
@@ -424,7 +485,7 @@ export const myProjects = [
     ],
   },
   {
-    id: 21,
+    id: 24,
     title: "CR7 Interactive Tribute Experience",
     description:
       "An immersive web experience celebrating Cristiano Ronaldo's legacy, featuring a dynamic 1,000-goal tracker, 3D elements, and cinematic animations.",
