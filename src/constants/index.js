@@ -191,7 +191,7 @@ export const myProjects = [
       },
     ],
   },
-{
+  {
     id: 10,
     title: "Infinity Cube — Parametric 3D Loop",
     description:
@@ -297,6 +297,90 @@ export const myProjects = [
   },
   {
     id: 15,
+    title: "Screw Jack Assembly",
+    description:
+      "3D parametric CAD assembly of a mechanical bottle screw jack designed in SOLIDWORKS for heavy vertical load lifting via ACME power screw actuation.",
+    subDescription: [
+      "Multi-part assembly featuring cast body housing, threaded power screw, nut, cup, washer, set screw, and tommy bar.",
+      "Concentric, coincident, and screw mates configured to simulate axial lift translation under rotational input.",
+      "Exported with multi-material surface finishes for interactive 3D web inspection.",
+    ],
+    href: "https://sketchfab.com/models/432a08f02a974266a2e2d149f668e390/embed",
+    logo: "/assets/logos/soildworks.png",
+    image: "/assets/projects/screw-jack.png",
+    tags: [
+      {
+        id: 1,
+        name: "SolidWorks",
+        path: "/assets/logos/soildworks.png",
+      },
+    ],
+  },
+  {
+    id: 16,
+    title: "Plummer Block Assembly",
+    description:
+      "3D parametric CAD assembly of a split pillow-block journal bearing modeled in SOLIDWORKS to support rotating shafts with radial load alignment.",
+    subDescription: [
+      "Precision assembly comprising cast base, upper cap, split brass journal bushes, snub pin, and hex lock nuts.",
+      "Engineered with concentric shaft bore alignment and mating split-line tolerances.",
+      "Published as an interactive 3D model with distinct metallic PBR finishes.",
+    ],
+    href: "https://sketchfab.com/models/c3390f4012a9468b8ff539ebd5ed368a/embed",
+    logo: "/assets/logos/soildworks.png",
+    image: "/assets/projects/plummer-block.png",
+    tags: [
+      {
+        id: 1,
+        name: "SolidWorks",
+        path: "/assets/logos/soildworks.png",
+      },
+    ],
+  },
+  {
+    id: 17,
+    title: "Connecting Rod Assembly",
+    description:
+      "3D parametric CAD assembly of an internal combustion engine connecting rod modeled in SOLIDWORKS to convert reciprocating piston motion into crankshaft rotation.",
+    subDescription: [
+      "Complete assembly including forged I-section shank, big-end bearing cap, bronze bushes, wrist pin, and fasteners.",
+      "Concentric and parallel assembly constraints verified for interference-free crank-pin articulation.",
+      "Exported for interactive 3D browser inspection with realistic alloy and brass appearances.",
+    ],
+    href: "https://sketchfab.com/models/e2d7ed77bc08402ca531382136a75aa0/embed",
+    logo: "/assets/logos/soildworks.png",
+    image: "/assets/projects/connecting-rod.png",
+    tags: [
+      {
+        id: 1,
+        name: "SolidWorks",
+        path: "/assets/logos/soildworks.png",
+      },
+    ],
+  },
+  {
+    id: 18,
+    title: "Flange Coupling Assembly",
+    description:
+      "3D parametric CAD assembly of a rigid protected-type flange coupling modeled in SOLIDWORKS for coaxial torque transmission between two shafts.",
+    subDescription: [
+      "Full mechanical assembly featuring driving/driven flanges, keyed shafts, taper keys, and hex bolts/nuts.",
+      "Concentric bolt-circle alignment and keyway mating evaluated for zero-slip torsional power transfer.",
+      "Published for interactive 3D WebGL inspection on Sketchfab.",
+    ],
+    href: "https://sketchfab.com/models/f684aaa4296e44698128daa7115a3b73/embed",
+    logo: "/assets/logos/soildworks.png",
+    image: "/assets/projects/flange-coupling.png",
+    tags: [
+      {
+        id: 1,
+        name: "SolidWorks",
+        path: "/assets/logos/soildworks.png",
+      },
+    ],
+  },
+  {
+    id: 19,
     title: "Converging Pipe CFD Simulation",
     description:
       "Computational Fluid Dynamics (CFD) simulation examining velocity contours and pressure distribution.",
@@ -317,7 +401,7 @@ export const myProjects = [
     ],
   },
   {
-    id: 16,
+    id: 20,
     title: "Laminar Pipe Flow Analysis",
     description:
       "Conducted a computational analysis of laminar flow through a constant-diameter pipe in ANSYS 2026 R1 (Student). The simulation effectively captures the development of a parabolic velocity profile, characterized by maximum velocity at the centerline and near-zero velocity at the walls due to the no-slip condition.",
@@ -338,7 +422,7 @@ export const myProjects = [
     ],
   },
   {
-    id: 17,
+    id: 21,
     title: "Cantilever Beam FEA",
     description:
       "Performed a Static Structural analysis of a cantilever beam in ANSYS 2026 R1 (Student). Applied a point load at the free end with a fixed support at the base. Results show a maximum total deformation of 0.1925 mm at the free end, with zero deformation at the fixed support.",
@@ -359,7 +443,7 @@ export const myProjects = [
     ],
   },
   {
-    id: 18,
+    id: 22,
     title: "Turbulent Flow Over a Backward-Facing Step",
     description:
       "Conducted a NASA-validated CFD simulation of turbulent flow over a backward-facing step. Validated wall shear stress and reattachment points against empirical NASA data to ensure computational accuracy.",
@@ -380,7 +464,7 @@ export const myProjects = [
     ],
   },
   {
-    id: 19,
+    id: 23,
     title: "Laminar Boundary Layer Over a Flat Plate",
     description:
       "Simulated the development of a laminar boundary layer over a flat plate. Successfully captured velocity contours and analyzed the boundary layer thickness growth along the length of the plate.",
@@ -401,7 +485,7 @@ export const myProjects = [
     ],
   },
   {
-    id: 20,
+    id: 24,
     title: "Shaft Torsion FEA",
     description:
       "Performed a Static Structural torsion analysis on a 500 mm × 40 mm Structural Steel circular shaft in ANSYS 2026 R1 (Student). Applied a 5 × 10⁵ N·mm torsional moment at the free end with a fixed support at the opposite face to evaluate shear stress, von-Mises stress, and angular deformation.",
@@ -422,7 +506,7 @@ export const myProjects = [
     ],
   },
   {
-    id: 21,
+    id: 25,
     title: "Pin Fin Steady-State Thermal Analysis",
     description:
       "Conducted a Steady-State Thermal simulation of a 100 mm × 10 mm Aluminium K205 circular pin fin in ANSYS 2026 R1 (Student). Evaluated conductive-convective heat dissipation with a 100 °C base temperature and 30 °C ambient convection.",
@@ -443,7 +527,7 @@ export const myProjects = [
     ],
   },
   {
-    id: 22,
+    id: 26,
     title: "Rotating Disc Axisymmetric FEA",
     description:
       "Executed a 2D axisymmetric Static Structural analysis of a rotating Structural Steel disc (125 mm × 10 mm) at 628.32 rad/s in ANSYS 2026 R1 (Student) to determine centrifugal hoop/radial stresses and radial expansion.",
@@ -464,7 +548,7 @@ export const myProjects = [
     ],
   },
   {
-    id: 23,
+    id: 27,
     title: "Rotating Shaft Modal Vibration Analysis",
     description:
       "Conducted a free-vibration Modal analysis of a 600 mm Structural Steel shaft carrying a 9 kg central point mass in ANSYS 2026 R1 (Student), extracting the first 8 natural frequencies and bending/torsional mode shapes.",
@@ -485,7 +569,7 @@ export const myProjects = [
     ],
   },
   {
-    id: 24,
+    id: 28,
     title: "CR7 Interactive Tribute Experience",
     description:
       "An immersive web experience celebrating Cristiano Ronaldo's legacy, featuring a dynamic 1,000-goal tracker, 3D elements, and cinematic animations.",
