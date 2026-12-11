@@ -640,6 +640,14 @@ export const experiences = [
 
 export const reviews = [
   {
+    name: "Simon Akinie",
+    username: "Graduate Chemical Engineer | Former Machinist | Mechanical Designer",
+    body: "Impressive.",
+    initials: "SA",
+    avatarColor: "bg-emerald-700",
+    href: "https://lnkd.in/p/dA-DNCAV",
+  },
+  {
     name: "SOLIDWORKS",
     username: "@solidworks",
     body: "Incredible attention to detail here! Thanks for showing us!",
