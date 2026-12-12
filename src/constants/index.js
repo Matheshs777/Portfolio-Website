@@ -640,6 +640,22 @@ export const experiences = [
 
 export const reviews = [
   {
+    name: "Ramin Shabib",
+    username: "Engineering Student | Dual Enrollment | Applied Mathematics & Physical Sciences",
+    body: "This is incredible. I hope that one day I will have the skills to replicate something like this.",
+    initials: "RS",
+    avatarColor: "bg-slate-600",
+    href: "https://lnkd.in/p/dvTcahv4",
+  },
+  {
+    name: "Mohammed Taqi",
+    username: "Aircraft Engineer | Executive Assistant at Gulf World Company",
+    body: "Good work, and the note about a shared origin and naming rule is a real practice in assemblies. For an engine model, it is worth adding clearances to the check: tip clearance and kerf? between rotating and static parts, and an interference check across the whole assembly. Did you model the shaft arrangement as one or two spools?",
+    initials: "MT",
+    avatarColor: "bg-amber-700",
+    href: "https://lnkd.in/p/dazTzMcx",
+  },
+  {
     name: "Simon Akinie",
     username: "Graduate Chemical Engineer | Former Machinist | Mechanical Designer",
     body: "Impressive.",
