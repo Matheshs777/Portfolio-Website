@@ -666,9 +666,9 @@ export const reviews = [
   {
     name: "SOLIDWORKS",
     username: "@solidworks",
-    body: "Incredible attention to detail here! Thanks for showing us!",
+    body: "This turned out great! Thanks for giving us a look at your project!",
     img: "/assets/logos/soildworks.png",
-    href: "https://lnkd.in/p/gU_VFdWA",
+    href: "https://lnkd.in/p/dNfNS482",
   },
   {
     name: "Sleem Mohammad",
