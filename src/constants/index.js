@@ -640,28 +640,11 @@ export const experiences = [
 
 export const reviews = [
   {
-    name: "Ramin Shabib",
-    username: "Engineering Student | Dual Enrollment | Applied Mathematics & Physical Sciences",
-    body: "This is incredible. I hope that one day I will have the skills to replicate something like this.",
-    initials: "RS",
-    avatarColor: "bg-slate-600",
-    href: "https://lnkd.in/p/dvTcahv4",
-  },
-  {
-    name: "Mohammed Taqi",
-    username: "Aircraft Engineer | Executive Assistant at Gulf World Company",
-    body: "Good work, and the note about a shared origin and naming rule is a real practice in assemblies. For an engine model, it is worth adding clearances to the check: tip clearance and kerf? between rotating and static parts, and an interference check across the whole assembly. Did you model the shaft arrangement as one or two spools?",
-    initials: "MT",
-    avatarColor: "bg-amber-700",
-    href: "https://lnkd.in/p/dazTzMcx",
-  },
-  {
-    name: "Simon Akinie",
-    username: "Graduate Chemical Engineer | Former Machinist | Mechanical Designer",
-    body: "Impressive.",
-    initials: "SA",
-    avatarColor: "bg-emerald-700",
-    href: "https://lnkd.in/p/dA-DNCAV",
+    name: "SOLIDWORKS",
+    username: "@solidworks",
+    body: "Incredible attention to detail here! Thanks for showing us!",
+    img: "/assets/logos/soildworks.png",
+    href: "https://lnkd.in/p/gU_VFdWA",
   },
   {
     name: "SOLIDWORKS",
@@ -669,6 +652,14 @@ export const reviews = [
     body: "This turned out great! Thanks for giving us a look at your project!",
     img: "/assets/logos/soildworks.png",
     href: "https://lnkd.in/p/dNfNS482",
+  },
+  {
+    name: "Mohammed Taqi",
+    username: "Aircraft Engineer | Executive Assistant at Gulf World Company",
+    body: "Good work, and the note about a shared origin and naming rule is a real practice in assemblies. Adding tip clearance, thermal growth, and full-assembly interference checks brings this engine model to real engineering standards.",
+    initials: "MT",
+    avatarColor: "bg-amber-700",
+    href: "https://lnkd.in/p/dazTzMcx",
   },
   {
     name: "Sleem Mohammad",
@@ -700,14 +691,6 @@ export const reviews = [
     initials: "YA",
     avatarColor: "bg-orange-700",
     href: "https://lnkd.in/p/grYgdmTY",
-  },
-  {
-    name: "Nobpawan WunderView.",
-    username: "Automotive CGI Specialist",
-    body: "Great work on the assembly!",
-    initials: "NW",
-    avatarColor: "bg-violet-700",
-    href: "https://lnkd.in/p/gZrAdNt7",
   },
   {
     name: "Zeinab Tayyar",
