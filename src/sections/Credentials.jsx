@@ -42,6 +42,7 @@ const Credentials = () => {
     "/assets/projects/AI for Research and Insights.jpg",
     "/assets/projects/AI for Writing and Communicating.jpg",
     "/assets/projects/Introduction to AI.jpg",
+    "/assets/projects/MATHESH-S-Participant-Certificate.jpg",
     "/assets/projects/antidrag.jpeg",
     "/assets/projects/Tobacco Pledge.jpeg",
     "/assets/projects/Say No To Drugs.png",
