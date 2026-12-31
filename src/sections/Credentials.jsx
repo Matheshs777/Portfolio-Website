@@ -1,5 +1,6 @@
 const Credentials = () => {
   const certificates = [
+    "assets/projects/SOLIDWORKS Design Associate.png",
     "/assets/projects/SOLIDWORKS xDesign Associate Certificate.png",
     "/assets/projects/SOLIDWORKS xShape Associate Certificate.png",
     "/assets/projects/SOLIDWORKS Additive Manufacturing Associate.png",
